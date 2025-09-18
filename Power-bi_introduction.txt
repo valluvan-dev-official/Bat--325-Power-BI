@@ -1,0 +1,158 @@
+EDA : Exploratory Data Analytics 
+
+	
+	1. Data Collection
+
+	2. Data Understanding
+
+	3. Data Celaning
+
+	4. Data Transformation
+
+	5. Data Visulaization
+
+
+
+============== Power Bi ===============
+
+	Power BI is a Suite of Business analytics tools by  Microsoft.
+
+	It allows you to connect to varous data sources,transform and model data and create 	
+	- insightfull reports and dashboards.
+
+
+	Power BI Desktop :
+
+		a windows application for creating reports and data visualizations.
+
+	Power BI Service :
+
+		a Online SaaS(Software as a Service) platform for publishing, sharing and collaborating 
+		on reports.
+
+	Power BI Mobile :
+
+		Apps for viewing and interacting with reports on mobile devices.
+
+
+Key Components in Power bi :
+
+	1. Power Query :
+
+		Tool for Data Connectvity and Preparation
+
+	2. Power Pivot :
+
+		Tool for Data Medeling and advanced Calculations
+
+	3. Power View  :
+
+		Tool for Data Visualization and creating reports.
+
+	4. Power Map   :
+
+		Tool for 3D geospatial data visualization.
+
+
+Why Power BI?
+
+	High Search Volume
+
+	Maximum Features
+
+	You Can write 1200 different Functions , MFunctions, DAX Functions 200+ Visuals
+
+	Cost of Power BI Low Per user
+
+	Data Connectivity - 100+ Different Data Sources
+
+	Structured data,Semi Structured Data , Unstructured Data
+
+
+
+Power BI Interface :
+
+	Home Ribbon
+
+	left :
+
+		1. Report view
+		2. Table View
+		3. Model View
+		4. Dax Query View
+		5. TMDL - Tabular Model Definition Language
+
+	Right :
+		
+		1. Filter Pane
+		2. Visulaization pane
+		3. Fields pane
+
+
+=========== Power Query Editor ============
+
+- ETL Tool 
+
+- GUI _ Formula Language (M Language)
+
+
+"18-09-2025"
+
+18/09/2025
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
